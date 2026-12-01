@@ -1,0 +1,6 @@
+{
+  "name": "PAIKRA AI",
+  "description": "AI video creation studio with Hindi and English moral story generation, character consistency lock, 3D cartoon and realistic scene synthesis, AI voiceover, and MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
